@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Ma Boutique</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #f5f5f5;
+      text-align: center;
+    }
+
+    h1 {
+      background: black;
+      color: white;
+      padding: 20px;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .product {
+      background: white;
+      padding: 20px;
+      margin: 20px;
+      width: 200px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    button {
+      background: green;
+      color: white;
+      padding: 10px;
+      border: none;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: darkgreen;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Ma Boutique</h1>
+
+  <div class="container">
+
+    <div class="product">
+      <h2>Produit 1</h2>
+      <p>10€</p>
+      <button onclick="commander('Produit 1')">Commander</button>
+    </div>
+
+    <div class="product">
+      <h2>Produit 2</h2>
+      <p>15€</p>
+      <button onclick="commander('Produit 2')">Commander</button>
+    </div>
+
+  </div>
+
+  <script>
+    function commander(produit) {
+      window.location.href =
+        "mailto:tonemail@gmail.com?subject=Commande&body=Je veux commander : " + produit;
+    }
+  </script>
+
+</body>
+</html>
